@@ -321,7 +321,11 @@ public class Function {
 		addOperands(tokens1, tokens2);
 	}
 	
+	// With the newly parsed operand arraylists, we can now figure out what operands will be created accordingly.
+	
 	private void addOperands(ArrayList<String> tokens1, ArrayList<String> tokens2) {
+		
+		
 		if (tokens1.size() > 1) {
 			
 			Function tempFunc = new Function(tokens1);
